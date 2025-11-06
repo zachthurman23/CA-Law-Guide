@@ -1,0 +1,7 @@
+{
+  "name": "CA Law Guide",
+  "description": "A mobile-first application for California law enforcement officers to quickly look up penal codes, understand crime elements, and get AI-powered legal assistance in the field.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
